@@ -1,0 +1,6 @@
+{
+  "name": "EduNext Smart Classroom",
+  "description": "Hệ sinh thái quản lý lớp học thông minh toàn diện điều phối bởi EduNext Smart Architect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
